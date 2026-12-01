@@ -139,11 +139,17 @@
     </screenshot>
   </screenshots>
 
+  <branding>
+    <color type="primary" scheme_preference="light">#794a85</color>
+    <color type="primary" scheme_preference="dark">#af7faf</color>
+  </branding>
+
   <url type="homepage">https://pidgin.im/</url>
   <url type="bugtracker">https://issues.imfreedom.org/issues/PIDGIN</url>
   <url type="faq">https://pidgin.im/development/faq/</url>
   <url type="help">https://pidgin.im/help/</url>
-  <url type="vcs-browser">https://keep.imfreedom.org/pidgin/</url>
+  <url type="donation">https://imfreedom.org/donate/</url>
+  <url type="vcs-browser">https://keep.imfreedom.org/pidgin/pidgin/file/release-2.x.y/</url>
 
   <update_contact>devel@pidgin.im</update_contact>
 
